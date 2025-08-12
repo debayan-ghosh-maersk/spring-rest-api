@@ -18,7 +18,7 @@
         "params": [
           {
             "name": "id",
-            "value": "E123",
+            "value": "123",
             "type": "path",
             "enabled": true
           }
@@ -85,7 +85,7 @@
         "params": [
           {
             "name": "id",
-            "value": "E123",
+            "value": "123",
             "type": "path",
             "enabled": true
           }
@@ -122,7 +122,7 @@
         "params": [],
         "body": {
           "mode": "json",
-          "json": "{\n  \"id\": \"E123\",\n  \"firstName\": \"Debayan\",\n  \"lastName\": \"Ghosh\",\n  \"email\": \"debayan.ghosh@example.com\"\n}\n",
+          "json": "{\n  \"id\": \"123\",\n  \"firstName\": \"Debayan\",\n  \"lastName\": \"Ghosh\",\n  \"email\": \"debayan.ghosh@example.com\"\n}\n",
           "formUrlEncoded": [],
           "multipartForm": [],
           "file": []
@@ -146,6 +146,8 @@
     "ignore": [
       "node_modules",
       ".git"
-    ]
+    ],
+    "size": 0.0008831024169921875,
+    "filesCount": 4
   }
 }

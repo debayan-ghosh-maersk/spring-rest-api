@@ -1,6 +1,7 @@
 package com.example.debayan.service;
 
 import com.example.debayan.model.Employee;
+import com.example.debayan.repository.EmployeeRepository;
 import lombok.AllArgsConstructor;
 import org.springframework.stereotype.Service;
 
@@ -10,21 +11,17 @@ import java.util.List;
 @AllArgsConstructor
 public class EmployeeService {
 
-    public Employee getEmployeeByID(String id, List<Employee> employeeList) {
-        for(Employee employee:employeeList){
-            if(employee.getId().equals(id)){
-                return employee;
-            }
-        }
-        return null;
+    private EmployeeRepository employeeRepository;
+
+    public List<Employee> getAllEmployee() {
+        return employeeRepository.findAll();
     }
 
-    public boolean checkDuplicate(Employee employee, List<Employee> employeeList) {
-        for(Employee emp:employeeList){
-            if(employee.getId().equals(emp.getId())){
-                return true;
-            }
-        }
-        return false;
+    public Employee getEmployeeByID(Long id) {
+        return employeeRepository.findById(id).orElse(null);
+    }
+
+    public boolean checkDuplicate(Employee employee) {
+        return employeeRepository.findById(employee.getId()).isPresent();
     }
 }
